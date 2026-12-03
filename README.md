@@ -14,8 +14,7 @@ Lo declaramos de forma transparente.
 - Levantamiento de requisitos, historias de usuario y priorización MoSCoW (Fase I).
 - Diseño UX/UI, sistema de diseño y prototipo navegable en Figma (Fase II).
 - Definición del flujo, de los datos de ejemplo y de las reglas de negocio.
-- Instrucciones (prompts) y supervisión de lo generado, [revisión de código],
-  [pruebas del flujo], [correcciones manuales: indicar cuáles].
+- Instrucciones (prompts) y supervisión de lo generado.
 - Elección del stack y decisiones de arquitectura, y su documentación.
 
 ### Alcance y limitaciones
